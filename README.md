@@ -159,11 +159,33 @@ Saya adalah mahasiswa **Teknik Informatika** di **Universitas Yudharta Pasuruan*
       </p>
     </td>
     <td width="50%" valign="top" style="padding: 15px;">
-      <h4 align="center">🚀 More Coming Soon</h4>
+      <h4 align="center">🏢 Sistem Peminjaman Ruang</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Room_Booking-Web_App-6b21a8?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Sistem Peminjaman Ruang" />
+      </p>
+      <p align="center">Aplikasi web peminjaman ruangan dengan frontend Vue, backend Hono di Cloudflare Workers, dan database SQLite.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+      </p>
+      <p align="center">
+        <a href="https://ta-peminjaman-ruang.hakkullqoull.workers.dev/">
+          <img src="https://img.shields.io/badge/🌐_Live_Demo-581c87?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Live Demo" />
+        </a>
+        <a href="https://github.com/Hakkul/tugas-akhir.git">
+          <img src="https://img.shields.io/badge/📂_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repo" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr bgcolor="#1e1b2e">
+    <td colspan="2" align="center" valign="middle" style="padding: 18px;">
+      <h4 align="center">🚀 More Projects Coming Soon</h4>
       <p align="center">
         <img src="https://img.shields.io/badge/Stay_Tuned-In_Development-3b0764?style=for-the-badge" alt="Coming Soon" />
       </p>
-      <p align="center">Eksplorasi proyek baru sedang dalam tahap pengerjaan dan pengembangan.</p>
+      <p align="center">Eksplorasi aplikasi web, mobile, dan tugas akhir berikutnya sedang dalam tahap pengembangan.</p>
     </td>
   </tr>
 </table>
@@ -189,6 +211,7 @@ Saya adalah mahasiswa **Teknik Informatika** di **Universitas Yudharta Pasuruan*
     <td align="center" width="150"><b>Text Editor</b></td>
     <td>
       <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+      <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
     </td>
   </tr>
   <tr>
