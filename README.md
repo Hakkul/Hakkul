@@ -113,9 +113,9 @@ Saya adalah mahasiswa **Teknik Informatika** di **Universitas Yudharta Pasuruan*
     <td width="50%" valign="top" style="padding: 15px;">
       <h4 align="center">🗣️ SpeekUp</h4>
       <p align="center">
-        <img src="https://img.shields.io/badge/SpeekUp-Web_App-6b21a8?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="SpeekUp" />
+        <img src="https://img.shields.io/badge/SpeekUp-English_Learning_App-6b21a8?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="SpeekUp" />
       </p>
-      <p align="center"> Web ini tentang pembelajaran bahasa inggris tingkat lanjut mulai dari umum sampai dengan perkuliahan yang dimana di dalamnya ada fitur speekUp, Reading, dan write</p>
+      <p align="center">Aplikasi pembelajaran bahasa Inggris interaktif berbasis Vue dengan Supabase dan Google Auth yang dilengkapi latihan reading, speaking, dan writing.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
@@ -133,13 +133,38 @@ Saya adalah mahasiswa **Teknik Informatika** di **Universitas Yudharta Pasuruan*
   </tr>
   <tr bgcolor="#1e1b2e">
     <td width="50%" valign="top" style="padding: 15px;">
+      <h4 align="center">📱 Find My Phone</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Find_My_Phone-Android_&_Web-6b21a8?style=for-the-badge&logo=kotlin&logoColor=white" alt="Find My Phone" />
+      </p>
+      <p align="center">Aplikasi pelacak perangkat berbasis Kotlin yang terhubung ke web tracker (React & Hono di Cloudflare); pengguna menginstal APK lalu memasukkan email dan nama device untuk dipantau melalui web.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" />
+        <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+      </p>
+      <p align="center">
+        <a href="https://drive.google.com/drive/folders/1MtepjsaO4aTZ5RRV8VSkuHeIuBSj3dUX?usp=sharing">
+          <img src="https://img.shields.io/badge/📥_Download_APK_(Drive)-3DDC84?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download APK" />
+        </a>
+      </p>
+      <p align="center">
+        <a href="https://github.com/Hakkul/mobile-tracker-hp.git">
+          <img src="https://img.shields.io/badge/📱_APK_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="APK Repo" />
+        </a>
+        <a href="https://github.com/Hakkul/device-monitor.git">
+          <img src="https://img.shields.io/badge/🌐_Web_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Web Repo" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top" style="padding: 15px;">
       <h4 align="center">🚀 More Coming Soon</h4>
       <p align="center">
         <img src="https://img.shields.io/badge/Stay_Tuned-In_Development-3b0764?style=for-the-badge" alt="Coming Soon" />
       </p>
       <p align="center">Eksplorasi proyek baru sedang dalam tahap pengerjaan dan pengembangan.</p>
     </td>
-    <td width="50%" valign="top" style="padding: 15px;"></td>
   </tr>
 </table>
 
@@ -157,6 +182,7 @@ Saya adalah mahasiswa **Teknik Informatika** di **Universitas Yudharta Pasuruan*
       <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -178,6 +204,7 @@ Saya adalah mahasiswa **Teknik Informatika** di **Universitas Yudharta Pasuruan*
     <td align="center" width="150"><b>Database & OS</b></td>
     <td>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
       <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
       <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
     </td>
@@ -192,17 +219,18 @@ Saya adalah mahasiswa **Teknik Informatika** di **Universitas Yudharta Pasuruan*
   </tr>
 </table>
    
+---
+
 ### 📊 GitHub Activity & Stats
 
 <table width="100%" style="border-collapse: collapse;">
   <tr>
-    <td width="50%" align="center" valign="middle" style="padding: 10px;">
+    <td width="50%" align="center" valign="middle" style="padding: 15px;">
       <h4 align="center" style="margin-bottom: 15px;">💻 Core Languages</h4>
       <p align="center" style="line-height: 2;">
         <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
         <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
       </p>
@@ -212,7 +240,8 @@ Saya adalah mahasiswa **Teknik Informatika** di **Universitas Yudharta Pasuruan*
     </td>
   </tr>
 </table>
-  ---
+
+---
 
 ## 🎓 Perjalanan Akademik & Tugas Akhir
 
@@ -220,7 +249,7 @@ Saya adalah mahasiswa **Teknik Informatika** di **Universitas Yudharta Pasuruan*
 | :---: | :--- | :---: | :---: |
 | **Semester 1** | **Sistem Pendaftaran Kampus**<br>Aplikasi manajemen dan pendaftaran mahasiswa berbasis CLI/Python. | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | [🔗 Lihat Kode](https://github.com/Hakkul/task_sem1) |
 | **Semester 2** | **Aplikasi Web Filtering & Sorting Data**<br>Aplikasi web pengolahan data min. 100 data dengan fitur pencarian dan pengurutan interaktif menggunakan Streamlit. | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white) | [🔗 Lihat Kode](https://github.com/Hakkul/task_sem2) |
-| **Semester 3** | ⏳ *Coming Soon* | - | `-` |
+| **Semester 3** | **Sistem Peminjaman Ruang**<br>Aplikasi web peminjaman ruangan dengan frontend Vue, backend Hono di Cloudflare Workers, dan database SQLite. | ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white) ![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) | [🔗 Repo](https://github.com/Hakkul/tugas-akhir.git) • [🌐 Demo](https://ta-peminjaman-ruang.hakkullqoull.workers.dev/) |
 | **Semester 4** | ⏳ *Coming Soon* | - | `-` |
 | **Semester 5** | ⏳ *Coming Soon* | - | `-` |
 | **Semester 6** | ⏳ *Coming Soon* | - | `-` |
